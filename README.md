@@ -37,7 +37,11 @@ Codex가 `SKILL.md`의 절차를 따르면서 요청에 해당하는 참고 지�
 
 ### Python과 YAML 검사
 
-[Python](https://www.python.org/downloads/) 3.10 이상을 준비하고 PowerShell에서 확인합니다. 아래 `python`은 [자동 검증 안내의 실행 환경 선택 기준](references/validation.md#실행과-읽기-범위)에 따라 확인한 명령이나 실행 파일 경로로 바꿉니다.
+[Python](https://www.python.org/downloads/) 3.10 이상을 준비한 뒤 스킬에 "Python 실행 파일 경로는 …이니 저장해줘" 또는 "사용 가능한 Python을 찾아서 설정해줘"라고 요청합니다. 경로 확인과 설정 생성·변경은 사용자가 요청했을 때만 수행합니다.
+
+확인된 경로는 스킬 설치 폴더의 `runtime.local.json`에 저장하고 이후 대화에서도 재사용합니다. 사용자 설치 위치는 `~/.agents/skills/project-docs/runtime.local.json`입니다. 평소에는 저장된 Python으로만 검증하며, 설정이 없거나 Python을 실행할 수 없으면 짧게 안내하고 Python 검사를 생략합니다. 이때 다른 경로를 자동 탐색하거나 같은 대화에서 반복 확인하지 않습니다. 경로를 바꾸려면 재설정을 요청합니다. 설정 파일은 Git에서 제외되며 설치 폴더를 삭제하면 함께 삭제됩니다.
+
+Python 버전·실행 경로 확인은 설정 요청을 처리할 때만 수행하며, 일반 문서 검증에서는 저장된 실행 파일로 검증 명령을 바로 실행합니다. 설정 절차는 [Python 개인 설정 안내](references/validation.md#python-실행-환경과-개인-설정)를 따릅니다. 아래 사전 준비 예시의 `python`은 확인한 실행 파일 경로로 바꾸고, PowerShell에서는 따옴표로 감싼 경로 앞에 `&`를 붙입니다.
 
 ```powershell
 python --version

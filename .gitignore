@@ -2,3 +2,4 @@
 Thumbs.db
 *.zip
 .idea/
+/runtime.local.json
