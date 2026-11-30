@@ -37,7 +37,7 @@ Codex가 `SKILL.md`의 절차를 따르면서 요청에 해당하는 참고 지�
 
 ### Python과 YAML 검사
 
-[Python](https://www.python.org/downloads/)을 설치하고 PowerShell에서 확인합니다. 아래 `python`은 문서 검증에 사용할 인터프리터입니다. 명령이 연결되어 있지 않으면 `py` 또는 실제 Python 실행 파일 경로로 바꿉니다.
+[Python](https://www.python.org/downloads/) 3.10 이상을 준비하고 PowerShell에서 확인합니다. 아래 `python`은 [자동 검증 안내의 실행 환경 선택 기준](references/validation.md#실행과-읽기-범위)에 따라 확인한 명령이나 실행 파일 경로로 바꿉니다.
 
 ```powershell
 python --version
