@@ -1,0 +1,7 @@
+interface:
+  display_name: "Project Docs Setting"
+  short_description: "검증에 사용할 Python 경로를 확인하고 개인 설정으로 저장"
+  default_prompt: "$project-docs-setting 검증에 사용할 Python 실행 경로를 설정해줘."
+
+policy:
+  allow_implicit_invocation: false

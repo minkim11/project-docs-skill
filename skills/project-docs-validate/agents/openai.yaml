@@ -1,0 +1,7 @@
+interface:
+  display_name: "Project Docs Validate"
+  short_description: "지정한 프로젝트 문서의 링크·ID·버전·OpenAPI를 수동 검증"
+  default_prompt: "$project-docs-validate 현재 프로젝트의 문서를 검증하고 결과를 보고해줘."
+
+policy:
+  allow_implicit_invocation: false
