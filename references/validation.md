@@ -63,6 +63,6 @@ OpenAPI 검사는 실행한 Python 환경에 **PyYAML이 이미 있을 때만** 
 - 전체 OpenAPI/JSON Schema 적합성, 예시와 스키마의 일치, 인증·응답의 충분성. 내부 이름 기반 앵커 `$ref`와 참조로 연결된 Path Item의 작업 검사는 SKIP한다. 실제 예시 값·default·const·enum·스키마 examples 배열·사용자 정의 x- 확장 값 안의 데이터는 `$ref` 검사에서 제외하며 callbacks·webhooks의 operationId/x-requirements도 자동 확인하지 않는다. 전용 검증기가 필요하다.
 - 코드·DB 스키마와 문서의 실제 일치, 테스트 기대 결과의 근거·구현으로부터의 독립성, 실행 결과, 토큰 절감. 이 스크립트는 테스트 코드나 fixture를 검사하지 않는다.
 
-내용 판단은 문서 작성·검토 요청에서 [리뷰 체크리스트](review-checklist.md)로 수행한다. 예를 들어 없는 REQ를 가리키는 API는 검사기로 찾을 수 있지만, 유효한 REQ를 연결한 API가 실제로 다른 동작을 규정하는지는 내용 검토가 필요하다. `Project Docs Validate`는 검사 결과를 보고하며 대상 문서나 MVP 상태를 수정하지 않는다.
+내용 판단은 문서 작성·검토 요청에서 [리뷰 체크리스트](review-checklist.md)로 수행한다. MVP의 기획 맥락이 충분한지, 판단 기준과 REQ/AC가 일치하는지는 내용 검토 대상이다. 검사기는 기획 맥락 절의 유무를 강제하거나 이전 버전과 개요를 비교하지 않는다. `Project Docs Validate`는 검사 결과를 보고하며 대상 문서나 MVP 상태를 수정하지 않는다.
 
 스킬 저장소의 검사 코드 자체를 검증하려면 저장된 Python 실행 경로를 사용해 저장소 루트에서 `python -B -m unittest discover -s tests -v`를 실행한다. 이는 스킬 유지보수용이며 대상 앱의 테스트가 아니다.
